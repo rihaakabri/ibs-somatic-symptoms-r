@@ -5,7 +5,12 @@ title: "Somatic symptom burden in irritable bowel syndrome: R analysis code"
 authors:
   - family-names: Akbari
     given-names: Reyhaneh
+    orcid: "https://orcid.org/0009-0002-4636-8102"
 version: "1.0.0"
+date-released: "2026-12-27"
+doi: "10.5281/zenodo.25695948"
+license: MIT
+repository-code: "https://github.com/rihaakabri/ibs-somatic-symptoms-r"
 abstract: >-
   R code for a cross-sectional study of somatic symptom frequency in 304 adults
   with irritable bowel syndrome. The script examines illness anxiety, perceived
