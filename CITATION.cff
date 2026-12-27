@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this analysis code, please cite the software and the associated study."
+type: software
+title: "Somatic symptom burden in irritable bowel syndrome: R analysis code"
+authors:
+  - family-names: Akbari
+    given-names: Reyhaneh
+version: "1.0.0"
+abstract: >-
+  R code for a cross-sectional study of somatic symptom frequency in 304 adults
+  with irritable bowel syndrome. The script examines illness anxiety, perceived
+  stress and emotional processing using multiple imputation, HC3 robust
+  regression inference, exploratory interaction tests and sensitivity analyses.
+  Participant-level data are excluded.
+keywords:
+  - irritable bowel syndrome
+  - somatic symptoms
+  - illness anxiety
+  - emotional processing
+  - perceived stress
+  - multiple imputation
+  - R
