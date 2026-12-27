@@ -1,8 +1,12 @@
 # Somatic symptom burden in irritable bowel syndrome
 
+[![DOI 10.5281/zenodo.25695948](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25695948-007EC6.svg)](https://doi.org/10.5281/zenodo.25695948)
+
 [Analysis.R](Analysis.R) contains the statistical analysis for a cross-sectional study of 304 adults with Rome IV irritable bowel syndrome (IBS) in Isfahan, Iran. The study examines how illness anxiety, perceived stress and emotional processing difficulties relate to the frequency of somatic symptoms.
 
-**Software author:** Reyhaneh Akbari  
+**Software author:** [Reyhaneh Akbari](https://orcid.org/0009-0002-4636-8102)  
+**Version:** 1.0.0  
+**License:** [MIT](LICENSE)  
 **Source code:** [rihaakabri/ibs-somatic-symptoms-r on GitHub](https://github.com/rihaakabri/ibs-somatic-symptoms-r)  
 **Related preprint:** [Somatic Symptom Burden in Irritable Bowel Syndrome: The Roles of Emotional Processing, Illness Anxiety, and Perceived Stress](https://doi.org/10.64898/2026.12.18.26370887)
 
@@ -62,4 +66,6 @@ The script writes CSV summaries underlying Tables 1–3 and S1–S15, four PDF f
 
 ## Citation
 
-Use [CITATION.cff](CITATION.cff) to cite the software. Include the archived version’s Zenodo DOI when available. Cite the linked preprint separately when discussing the study or its findings.
+Akbari, R. (2026). *Somatic symptom burden in irritable bowel syndrome: R analysis code* (Version 1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25695948
+
+[CITATION.cff](CITATION.cff) provides the software citation in machine-readable form. Cite the linked preprint separately when discussing the study or its findings.
